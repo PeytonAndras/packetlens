@@ -1,0 +1,144 @@
+/* Hand-drawn pen and paper wireframe styling */
+
+.wireframe-box {
+  border: 3px solid #1a1a1a;
+  background: white;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.wireframe-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 3px solid #1a1a1a;
+  border-radius: 2px 1px 3px 1px / 1px 3px 1px 2px;
+  pointer-events: none;
+}
+
+.wireframe-header {
+  border-bottom: 3px solid #1a1a1a;
+  background: white;
+}
+
+.wireframe-item {
+  border: 2px solid #333;
+  background: white;
+  border-radius: 2px 1px 2px 1px / 1px 2px 1px 2px;
+  box-shadow: 1px 1px 0 rgba(0,0,0,0.1);
+}
+
+.wireframe-item:hover {
+  background: white;
+  transform: translateY(-1px);
+}
+
+.wireframe-item-selected {
+  background: repeating-linear-gradient(
+    45deg,
+    #f5f5f5,
+    #f5f5f5 10px,
+    #e8e8e8 10px,
+    #e8e8e8 20px
+  );
+  border: 3px solid #000;
+}
+
+.wireframe-placeholder {
+  border: 3px dashed #666;
+  background: repeating-linear-gradient(
+    135deg,
+    #fafafa,
+    #fafafa 10px,
+    white 10px,
+    white 20px
+  );
+  border-radius: 2px 1px 3px 1px / 1px 3px 1px 2px;
+}
+
+.wireframe-button {
+  border: 3px solid #1a1a1a;
+  background: white;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.2);
+  border-radius: 2px 1px 2px 1px / 1px 2px 1px 2px;
+  transition: transform 0.1s;
+}
+
+.wireframe-button:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.2);
+}
+
+.wireframe-button:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 rgba(0,0,0,0.2);
+}
+
+.wireframe-button-active {
+  background: repeating-linear-gradient(
+    45deg,
+    #1a1a1a,
+    #1a1a1a 5px,
+    #333 5px,
+    #333 10px
+  );
+  color: white;
+}
+
+.wireframe-input {
+  border: 2px solid #333;
+  background: white;
+  border-radius: 1px 2px 1px 2px / 2px 1px 2px 1px;
+}
+
+.wireframe-label {
+  background: white;
+  border: 2px solid #333;
+  padding: 4px 8px;
+  display: inline-block;
+  border-radius: 2px 1px 2px 1px / 1px 2px 1px 2px;
+}
+
+.wireframe-text {
+  font-family: 'Indie Flower', cursive;
+  color: #1a1a1a;
+}
+
+/* Paper texture background */
+body {
+  background: 
+    linear-gradient(90deg, rgba(200,200,200,0.05) 1px, transparent 1px),
+    linear-gradient(rgba(200,200,200,0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Sketchy table lines */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+th, td {
+  border: 2px solid #333;
+  position: relative;
+}
+
+/* Hand-drawn annotations */
+.sketch-arrow::after {
+  content: '→';
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+.sketch-note {
+  background: #ffffcc;
+  border: 2px solid #666;
+  padding: 8px;
+  transform: rotate(-1deg);
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  border-radius: 2px 1px 3px 1px / 1px 3px 1px 2px;
+}
